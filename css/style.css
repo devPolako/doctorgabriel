@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(180deg, #09101a 0%, #04060b 100%);
+  color: #edf2f7;
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+.shader-bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 22% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 26%),
+    radial-gradient(circle at 75% 28%, rgba(12, 24, 38, 0.78) 0%, transparent 32%),
+    #04060b;
+}
+
+header {
+  padding: 38px 24px 28px;
+  text-align: center;
+  background: rgba(9, 14, 23, 0.92);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+header h1 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  color: #d4af37;
+  letter-spacing: 0.06em;
+}
+
+header p {
+  margin-top: 16px;
+  font-size: 1rem;
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #c2cbd9;
+}
+
+nav {
+  margin-top: 28px;
+}
+
+nav a {
+  color: #abb7c6;
+  text-decoration: none;
+  margin: 0 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: color 0.25s ease;
+}
+
+nav a:hover {
+  color: #d4af37;
+}
+
+#hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 68vh;
+  padding: 32px 24px;
+}
+
+.hero-card {
+  width: min(100%, 760px);
+  padding: 42px;
+  background: rgba(15, 24, 38, 0.95);
+  border: 1px solid rgba(212, 175, 55, 0.12);
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+}
+
+.hero-card h2 {
+  font-size: clamp(1.95rem, 3vw, 2.5rem);
+  margin-bottom: 22px;
+  color: #d4af37;
+}
+
+button {
+  padding: 14px 28px;
+  background: transparent;
+  color: #d4af37;
+  border: 1px solid rgba(212, 175, 55, 0.95);
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+button:hover {
+  background: rgba(212, 175, 55, 0.12);
+  transform: translateY(-2px);
+}
+
+.card {
+  max-width: 1140px;
+  margin: 50px auto;
+  padding: 40px;
+  background: rgba(12, 20, 33, 0.96);
+  backdrop-filter: blur(10px);
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.card h2 {
+  margin-bottom: 26px;
+  color: #d4af37;
+  letter-spacing: 0.02em;
+}
+
+.card p {
+  color: #ccd5e0;
+  font-size: 1rem;
+}
+
+.document-grid,
+.evidence {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.doc,
+.evidence-box {
+  padding: 26px;
+  background: rgba(13, 23, 36, 0.95);
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.doc {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 18px;
+}
+
+.doc h3,
+.evidence-box {
+  color: #e4e9f0;
+}
+
+.doc h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.doc a {
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.doc a:hover {
+  text-decoration: underline;
+}
+
+.evidence-box {
+  min-height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #d9e0ea;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.event {
+  padding: 26px;
+  border-left: 5px solid #d4af37;
+  background: rgba(16, 24, 40, 0.95);
+  border-radius: 18px;
+}
+
+.event span {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #d4af37;
+}
+
+.event p {
+  margin: 0;
+  color: #d8dce1;
+}
+
+form {
+  display: grid;
+  gap: 18px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 18px;
+  background: rgba(14, 22, 38, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #eef2f7;
+  border-radius: 16px;
+  font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #d4af37;
+  box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.12);
+}
+
+textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+footer {
+  padding: 32px 24px;
+  text-align: center;
+  margin-top: 60px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  color: #abb7c2;
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: 24px 18px;
+  }
+
+  .hero-card,
+  .card {
+    padding: 28px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px 10px;
+  }
+}
